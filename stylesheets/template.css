@@ -28,7 +28,9 @@
 
   --tag-background: #190529;
   --tag-color: #ff87ab;
-  --sotw-background: #210042;
+  --sotw-background: #220042;
+
+  --picture-filter: invert(0.91) hue-rotate(180deg) contrast(1.05);
 }
 
 [data-theme="light"] {
@@ -42,7 +44,9 @@
 
   --tag-background: #6df7bd;
   --tag-color: #190529;
-  --sotw-background: #cee1ec;
+  --sotw-background: #c9e7f1;
+
+  --picture-filter: none;
 }
 
 /* --- HEADER STYLES --- */

@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentIndex = 0;
     const totalSlides = slides.length;
     let autoSlideInterval;
-    const slideIntervalTime = 20000; 
+    const slideIntervalTime = 23000; 
 
     function createDots() {
         dotsContainer.innerHTML = '';

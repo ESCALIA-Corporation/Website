@@ -220,7 +220,7 @@ body {
   padding: 10px 0;
 }
 
-.proyects-cards-container {
+.projects-cards-container {
   display: flex;
   margin: 10px 0;
   gap: 25px;
@@ -303,7 +303,7 @@ body {
 .me-shape-purple {
   width: 900px;
   height: 900px;
-  background: #b300ea6c;
+  background: #6d00ea59;
   bottom: -400px;
   right: -300px;
   animation-delay: -7s;
@@ -312,7 +312,7 @@ body {
 .me-shape-yellow {
   width: 900px;
   height: 900px;
-  background: #ff222228;
+  background: #22ff9028;
   bottom: 0px;
   right: 500px;
   animation-delay: -10s;
