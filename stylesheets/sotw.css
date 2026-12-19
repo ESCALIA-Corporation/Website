@@ -1,0 +1,62 @@
+* {
+    font-family: "El Messiri", "Quicksand", sans-serif !important;
+    font-style: normal;
+}
+
+:root {
+  --background: #000208;
+  --container-background: #191919;
+  --container-border: 0.5px solid #303030;
+  --color: #ffffff;
+
+  --button-color: #a4031f;
+  --link-color: #FFFFFF;
+  --link-color-hover: #fa8191;
+
+  --header-background: #151515;
+
+  --subtext-color: #b0b8c2;
+
+  --tag-background: #ef447d1f;
+  --tag-color: #fca5b4;
+  --tag-border: #ef446f4d;
+
+  --sotw-background: #220042;
+
+  --picture-filter: invert(0.91) hue-rotate(180deg) contrast(1.05);
+
+  --media-fade-color: 25, 25, 25;
+  --media-fade-top: 0.85;
+  --media-fade-mid: 0.28;
+  --media-fade-bottom: 0.96;
+  --media-text-shadow: 0 2px 8px rgb(25, 25, 25, 0.85);
+}
+
+
+body {
+    color: var(--color);
+    background-color: var(--background);
+    overflow-x: hidden;
+}
+
+
+.header-link {
+    color: var(--link-color);
+    font-family: "Quicksand", sans-serif !important;
+}
+
+.header-link:hover {
+    color: var(--link-color-hover);
+}
+
+.hero-container {
+    padding-top: 70px;
+    height: 300px;
+    text-align: center;
+    align-content: center;
+}
+
+.hero-title > h1 {
+    font-weight: bolder;
+    font-size: 50px;
+}

@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html data-theme="dark" lang="en">
+<html data-theme="light" lang="en">
 
 <head>
     <meta charset="UTF-8" />
+    <script src="../../../scripts/theme.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="jxsNYaYexEYAO6rML_X25AjsVwrg04iAzk_HkpSbo0g" />
     <meta name="description"
@@ -10,11 +11,10 @@
     <meta name="keywords"
         content="portafolio, estudiante, aprendizaje, desarrollo web, entusiasta, seguridad informática, Escalia, Alejandro Barrientos Escalante, beofalejandro">
     <meta name="author" content="Escalia">
-    <meta name="robots" content="index">
-    <title>Main Page | ESCALIA Site</title>
-    <link rel="stylesheet" href="../article1/style.css" />
-    <link rel="stylesheet" href="../../stylesheets/template.css" />
-    <link rel="Icon" href="../library/logotype_resourses/ESCALIA/ESCALIALogoCA.svg" />
+    <title>Portability Automation with Streamlit | ESCALIA Site</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="../../../stylesheets/template.css" />
+    <link rel="Icon" href="../../../library/logotype_resourses/ESCALIA/ESCALIALogoCA.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
@@ -23,8 +23,8 @@
 
 <body>
     <header id="header">
-        <a href="../../index.html">
-            <img src="../../library/logotype_resourses/ESCALIA/ESCALIALogo.svg" class="logo" alt="ESCALIA Logo" />
+        <a href="../../../index.html">
+            <img src="../../../library/logotype_resourses/ESCALIA/ESCALIALogo.svg" class="logo" alt="ESCALIA Logo" />
         </a>
         <input type="checkbox" id="menu" />
         <label for="menu">
@@ -42,111 +42,151 @@
                 </label>
             </li>
             <li class="item">
-                <a class="link" href="../../index.html">
+                <a class="link" href="../../../index.html">
                     <button class="header-link">Home</button></a>
             </li>
             <li class="item">
-                <a class="link" href="../../projects.html">
+                <a class="link" href="../../../projects.html">
                     <button class="header-link">Projects</button></a>
                 <ul class="dropdown">
+                    <li><a class="link" href="../../project-sections/code-projects/code-projects.html">
+                            <button class="header-link link-sub">Code Projects</button></a></li>
                     <li><a class="link" href="#">
-                            <button class="header-link link-sub">Python</button></a></li>
-                    <li><a class="link" href="#">
-                            <button class="header-link link-sub">Java</button></a></li>
+                            <button class="header-link link-sub">IoT Projects</button></a></li>
                     <li><a class="link" href="#">
                             <button class="header-link link-sub">Javascript</button></a></li>
                 </ul>
             </li>
             <li class="item">
-                <a class="link" href="../../news.html">
+                <a class="link" href="../../../news.html">
                     <button class="header-link">News</button></a>
             </li>
             <li class="item">
-                <a class="link" href="../../about.html">
+                <a class="link" href="../../../about.html">
                     <button class="header-link">About</button></a>
             </li>
         </ul>
     </header>
 
     <section class="title">
-        <h1>Portability Report with Streamlit for Telcel</h1>
+        <h1>Replacing Daily Manual Portability Reports with Web-Based Automation Using Python, Streamlit, and Oracle SQL
+        </h1>
+        <p class="subtext" style="font-style: italic;">Streamlining daily Prepaid and Postpaid line validation, reducing
+            manual bottlenecks and human error</p>
 
         <div class="tag-container">
             <button class="tag">Oracle SQL</button>
             <button class="tag">Python</button>
             <button class="tag">Streamlit</button>
-            <button class="tag">Github</button>
+            <button class="tag">GitHub</button>
 
         </div>
-        <br><br><br>
-        <div class="title-controls">
-            <a href="">
-                <button class="button">Repository</button>
-            </a>
+        <br>
+        <div class="title-extras">
+            <div class="title-highlights">
+                <div class="highlight">
+                    <p>25,000 Lines per Day</p>
+                </div>
+                <div class="highlight">
+                    <p>40% Time Saved</p>
+                </div>
+                <div class="highlight">
+                    <p>Easy Ticket Generation & Email Reporting</p>
+                </div>
+
+            </div>
+            <div class="title-controls">
+                <a href="">
+                    <button class="btn-active">Repository</button>
+                </a>
+            </div>
         </div>
     </section>
 
     <main class="article-body">
-        <div class="article-description">
-            <h2>Objective</h2>
+        <div>
+            <h2 class="article-description">Objective</h2>
             <br>
-            <p>During 4 months in my position in my current role, I've been working with technologies and performed
-                important
-                processes, The last be a Report for the daily portability numbers for the next day, That task it's
-                completely manual for employees, that activity is a too slow and had zero fault tolerance (if a phone
-                number wasn't properly identified, it wouldn't be analyzed), so, I started this project with two
-                objectives
+            <p class="article-description">Over the past 8 months in my current role, I have managed daily telecom
+                reporting workflows—most
+                critically, the next-day portability report. Previously, this task was completely manual for employees:
+                it was too slow and had zero fault tolerance, meaning if a phone number wasn't properly identified, it
+                wouldn't be analyzed.
             </p>
             <br>
-            <ul>
-                <li><strong>- First:</strong> Reduce processing times for employees.</li>
-                <li><strong>- Second:</strong> Automate manual tasks, such as database queries and data filtering.</li>
-            </ul>
-            <br>
-            <p>
-                Looking ahead, The next natural step is the implementation, that includes a detailed steps in how to
-                deploy this Project as cloud based app
-            </p>
+            <div class="objectives-container">
+                <div class="objective-card">
+                    <div>
+                        <p class="identifier">01</p>
+                    </div>
+                    <p class="card-text subtext">
+                        Automating repetitive Oracle SQL queries and data filtering
+                    </p>
+                </div>
+                <div class="objective-card">
+                    <div>
+                        <p class="identifier">02</p>
+                    </div>
+                    <p class="card-text subtext">Eliminating human error during daily Prepaid and Postpaid validation
+                    </p>
+                </div>
+            </div>
         </div>
 
         <div class="article-objective">
             <div class="text">
                 <h2>Manual Method</h2>
                 <br>
-                <p>The manual method is difficult and slow, The diagram explain how the task are performed, all parts of
-                    the
-                    process are so slowly and sometimes could have a human errors during the search and comparison.
+                <p>The manual workflow was slow and error-prone. The diagram illustrates how each step was executed,
+                    where manual searches and comparisons frequently introduced human error
                 </p>
                 <br>
-                <br>
-                <p>I identify some bottlenecks during manual task that make more difficult to the employee do the
-                    activity every day, and this query will be executed a least 3 times during the day:
+                <p>The process ran across four daily checkpoints as new lines arrived:
                 </p>
                 <br>
-                <ul>
-                    <li><strong>- 3:00:</strong> First report is available after 3:00 PM that includes the lines of the
-                        day</li>
-                    <br>
-                    <li><strong>- 6:00:</strong> The Second report is available at 6:00 when the Internal Platform
-                        collect the new lines</li>
-                    <br>
-                    <li><strong>- 8:00:</strong> The last report is available at 8:00 with the last lines of the day,
-                        also will be analyzed</li>
-                    <br>
-                    <li><strong>- 10:00:</strong> In this part, must make a final report of all the lines of the day,
-                        including the correct lines and it continues in error</li>
-                </ul>
+
+                <div class="time-report">
+                    <div class="time-container">
+                        <div class="time-tag">
+                            <button class="identifier">3:00 PM</button>
+                        </div>
+                        <p class="time-text subtext">Initial query covering the first batch of lines available for the
+                            day.
+                        </p>
+                    </div>
+                    <div class="time-container">
+                        <div class="time-tag">
+                            <button class="identifier">6:00 PM</button>
+                        </div>
+                        <p class="time-text subtext">Comparison pass incorporating newly collected lines from the
+                            internal
+                            platform.
+                        </p>
+                    </div>
+                    <div class="time-container">
+                        <div class="time-tag">
+                            <button class="identifier">8:00 PM</button>
+                        </div>
+                        <p class="time-text subtext">Final comparison pass with the last lines of the day prior to
+                            consolidation.
+                        </p>
+                    </div>
+                    <div class="time-container">
+                        <div class="time-tag">
+                            <button class="identifier">10:00 PM</button>
+                        </div>
+                        <p class="time-text subtext">Final report combining valid lines and still-pending errors for the
+                            next shift
+                        </p>
+                    </div>
+                </div>
                 <br>
-                <p>Their analysis were represented in the graph's separated by hours and includes different steps,
-                    different analysis and follow previous lines reported</p>
-                <br>
-                <br>
-                <p>Lastly will be presented in a final report and share with the next shift employees, This made for
-                    ensure the correct "Porting" of all the lines</p>
+                <p>Because each slot required separate analysis, cross-checking previously reported lines, and
+                    re-running queries capped at 999 lines per batch, operators spent excessive time looping through
+                    fixes before handing off the final report to ensure proper porting.</p>
             </div>
 
             <div class="diagram">
-                <br>
                 <div class="timeline-tabs-container">
                     <div class="tabs-header" role="tablist">
                         <button class="tab-btn active" onclick="openStepTab(event, 'step-300')" role="tab">
@@ -168,27 +208,22 @@
                         <div class="diagram-box">
                             <pre class="mermaid">
                             flowchart TD
-                            
-                            A1["Extract two base files (Prepaid & Pospaid) files from Internal Platform"]
-                            A2["Filter lines by day and merge both files"]
-                            A3["Format lines using SQL syntax"]:::bottleneck
-                            A4["Execute manual queries (max 999 lines per query)"]:::bottleneck
-                            A5["Analyze error lines, fix manually"]:::bottleneck
-                            A6{"Are there unresolved errors?"}
-                            A7["Generate Tickets and Emails"]
-                            A8["End of Process"]
+                                A1["Extract two base files (Prepaid & Postpaid) files from Internal Platform"]
+                                A2["Filter lines by day and merge both files"]
+                                A3["Format lines using SQL syntax"]:::bottleneck
+                                A4["Execute manual queries (max 999 lines per query)"]:::bottleneck
+                                A5["Analyze error lines, fix manually"]:::bottleneck
+                                A6{"Are there unresolved errors?"}
+                                A7["Generate Tickets and Emails"]
+                                A8["End of Process"]
 
-                            %% Ramas de la decisión (Sí / No)
-                            A6 -->|No| A8
-                            A6 -->|Yes| A7
+                                A6 -->|No| A8
+                                A6 -->|Yes| A7
 
-                            A1 --> A2 --> A3 --> A4 --> A5 --> A6
-                            A7 --> A8
-                            A5 -->|Loop for corrections| A3
-
-                            classDef default fill:#1a1a1a,stroke:#444444,stroke-width:1px,color:#e0e0e0,rx:6,ry:6;
-                            classDef bottleneck fill:#2a151b,stroke:#9e3b56,stroke-width:1.5px,color:#ffffff,rx:6,ry:6;
-                        </pre>
+                                A1 --> A2 --> A3 --> A4 --> A5 --> A6
+                                A7 --> A8
+                                A5 -->|Loop for corrections| A3
+                            </pre>
                         </div>
                     </div>
 
@@ -197,10 +232,14 @@
                         <div class="diagram-box">
                             <pre class="mermaid">
                             flowchart TD
-                            B1["Compare lines with..."] --> B2["Tu siguiente paso aquí"]
+                            A1["Extract two base files (Prepaid & Pospaid) files from Internal Platform"]
+                            A2["Merge both files and compare with 3:00 PM lines"]
+                            A3["Format only the new lines using SQL syntax"]:::bottleneck
+                            A4["Execute manual queries (max 999 lines per query)"]:::bottleneck
+
+                            A1 --> A2 --> A3 --> A4
                             
-                            classDef default fill:#1a1a1a,stroke:#444444,stroke-width:1px,color:#e0e0e0,rx:6,ry:6;
-                            classDef bottleneck fill:#2a151b,stroke:#9e3b56,stroke-width:1.5px,color:#ffffff,rx:6,ry:6;
+                            
                         </pre>
                         </div>
                     </div>
@@ -212,8 +251,7 @@
                             flowchart TD
                             C1["Tu paso final de las 8:00 aquí"]
                             
-                            classDef default fill:#1a1a1a,stroke:#444444,stroke-width:1px,color:#e0e0e0,rx:6,ry:6;
-                            classDef bottleneck fill:#2a151b,stroke:#9e3b56,stroke-width:1.5px,color:#ffffff,rx:6,ry:6;
+                        
                         </pre>
                         </div>
                     </div>
@@ -225,37 +263,34 @@
                             flowchart TD
                             C1["Tu paso final de las 10:00 aquí"]
                             
-                            classDef default fill:#1a1a1a,stroke:#444444,stroke-width:1px,color:#e0e0e0,rx:6,ry:6;
-                            classDef bottleneck fill:#2a151b,stroke:#9e3b56,stroke-width:1.5px,color:#ffffff,rx:6,ry:6;
                         </pre>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <br>
         <div>
-            <h2>How is the activity performed every day?</h2>
-            <br>
-            <p>This part explains the essential part of the activity, include the bottlenecks that I identified and the
-                potential risk that include do this activity in manual form</p>
 
+            <p>This walkthrough highlights the core manual steps, operational bottlenecks, and error risks behind the
+                legacy process.</p>
 
             <div class="step-slider-container">
                 <div class="slider-header">
-                    <h3>Step-by-Step</h3>
+                    <h2>Step by Step</h2>
                     <span id="step-counter" class="step-counter">Step 1 of 3</span>
                 </div>
 
                 <div class="slider-track" id="slider-track">
                     <div class="slide-item active">
                         <div class="media-canvas">
-                            <img src="pictures/extract.jpg" alt="Step 1">
+                            <img src="pictures/extract.png" alt="Step 1">
                         </div>
                         <div class="slider-caption">
-                            <div class="caption-text">
-                                <h4>1. Download Files from Internal Platform</h4>
-                                <p>The operator download the files (Prepaid & Postpaid) from the Internal Platform.</p>
+                            <div class="subtitle-text">
+                                <h4>1 - Download Files from Internal Platform</h4>
+                                <p>The operator downloads the files (Prepaid & Postpaid) from the
+                                    Internal Platform.</p>
+                                <p class="subtext" style="font-style: italic;">Risk: None</p>
                             </div>
                         </div>
                     </div>
@@ -274,14 +309,15 @@
                         </div>
                         <div class="slider-caption">
                             <div class="caption-text">
-                                <h4>2. Filter, Merge & Format</h4>
-                                <p>Files are filtered by Programed port date, after that are copied and format with
+                                <h4>2 - Filter, Merge & Format</h4>
+                                <p>Files are filtered by Programed port date, after that are copied and
+                                    format with
                                     SQL syntax '6120000000',</p>
+                                <p class="subtext" style="font-style: italic;">Risk: None</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- SLIDE 3: Ejemplo con código + imagen o elementos personalizados -->
                     <div class="slide-item">
                         <div class="media-canvas">
                             <div class="pictures">
@@ -296,28 +332,54 @@
                         </div>
                         <div class="slider-caption">
                             <div class="caption-text">
-                                <h4>3. Query, Copy and Analyze</h4>
-                                <p>Any erroneous or unparsed phone number triggers a manual fix loop or generates an
+                                <h4>3 - Query, Copy and Analyze</h4>
+                                <p>Any erroneous or unparsed phone number triggers a manual fix loop or
+                                    generates an
                                     incident ticket for support.</p>
+                                <p class="subtext" style="font-style: italic;">Risk: None</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Puedes agregar un SLIDE 4, 5, etc. aquí mismo y todo se actualizará solo -->
-
                 </div>
 
-                <!-- Controles de navegación -->
+
                 <div class="slider-controls">
-                    <button class="slider-btn" onclick="prevStep()">← Previous</button>
-                    <!-- Los puntos ahora se generan automáticamente con JS -->
+                    <button class="button" onclick="prevStep()"> ← Previous</button>
                     <div class="slider-dots" id="slider-dots"></div>
-                    <button class="slider-btn" onclick="nextStep()">Next →</button>
+                    <button class="button" onclick="nextStep()">Next → </button>
                 </div>
             </div>
         </div>
 
+        <section class="project-section">
+            <div class="mesh-container-elegant">
+                <div class="mesh-shape shape-cyan"></div>
+                <div class="mesh-shape shape-purple"></div>
+                <div class="mesh-shape shape-pink"></div>
+            </div>
+            </div>
+            <p class="space"></p>
+
+            <div class="gradient-to-solid"></div>
+        </section>
+
+        <section class="solid-continuation-section">
+            <div class="solid-continuation-inner">
+
+                <div class="project-content">
+                    <div class="transition-area"></div>
+                    
+                    <div class="product-title">
+                        <h2>Escalia's Alternative</h2>
+                    </div>
+
+                    <div class="product-diagram"></div>
+                </div>
+            </div>
+        </section>
     </main>
+
 
     <footer>
         <div class="about-me">
@@ -372,7 +434,7 @@
             </div>
             <figure class="f-logo">
                 <a href="#">
-                    <img class="foot-logo" src="../../library/logotype_resourses/ESCALIA/ESCALIALogo.svg"
+                    <img class="foot-logo" src="../../../library/logotype_resourses/ESCALIA/ESCALIALogo.svg"
                         alt="ESCALIA Logo" />
                 </a>
             </figure>
@@ -386,15 +448,15 @@
                 </ul>
             </div>
             <div class="credits">
-                <p>&copy; ESCALIA 2024</p>
+                <p>&copy; ESCALIA 2026</p>
             </div>
         </div>
     </footer>
 
     <!-- SCRIPTS -->
-    <script src="../../scripts/main.js"></script>
+    <script src="../../../scripts/main.js"></script>
     <script src="script.js"></script>
-    <script type="module" src="../../scripts/libaries/mermaid.js"></script>
+    <script type="module" src="../../../scripts/libaries/mermaid.js"></script>
 
 </body>
 

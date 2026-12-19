@@ -12,19 +12,24 @@ window.addEventListener('scroll', () => {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
-    const themeToggleBtn = document.getElementById('themeToggle');
+    const themeToggleCheckbox = document.getElementById('themeToggleCheckbox');
     const htmlElement = document.documentElement;
 
-    const currentTheme = localStorage.getItem('theme') || 'light';
-    htmlElement.setAttribute('data-theme', currentTheme);
-    themeToggleBtn.textContent = currentTheme === 'dark' ? 'Tema Claro' : 'Tema Oscuro';
+    function syncToggle() {
+        themeToggleCheckbox.checked = htmlElement.getAttribute('data-theme') === 'dark';
+    }
+    syncToggle();
 
-    themeToggleBtn.addEventListener('click', () => {
-        const newTheme = htmlElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    themeToggleCheckbox.addEventListener('change', () => {
+        const newTheme = themeToggleCheckbox.checked ? 'dark' : 'light';
         htmlElement.setAttribute('data-theme', newTheme);
-
-        themeToggleBtn.textContent = newTheme === 'dark' ? 'Tema Claro' : 'Tema Oscuro';
         localStorage.setItem('theme', newTheme);
+    });
+
+    window.addEventListener('pageshow', (event) => {
+        if (!event.persisted) return;
+        htmlElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+        syncToggle();
     });
 });
 

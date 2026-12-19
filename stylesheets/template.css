@@ -5,48 +5,84 @@
   list-style: none;
   text-decoration: none;
   font-family: "Quicksand", "Comfortaa", sans-serif;
+  line-height: 1.4;
 }
 
 :root {
-  --dark-container-border: 0.5px solid #303030;
+  --escalia-logo: #ec0138;
+
   --datk-container-shadow: #5301ec25 0 5px 20px -2px;
 
   --hbc-background-base: #02061b;
   --hbc-border-color: #e169ff;
 }
 
-:root, [data-theme="dark"] {
-  --escalia-logo: #ec0138;
 
+:root,
+[data-theme="dark"] {
   --background: #151515;
   --container-background: #191919;
+  --container-border: 0.5px solid #303030;
+  --container-border-color: #303030; 
   --color: #ffffff;
+
   --button-color: #a4031f;
   --link-color: #FFFFFF;
-  --link-color-hover: #fc99a6;
+  --link-color-hover: #fa8191;
+
   --header-background: #151515;
 
-  --tag-background: #190529;
-  --tag-color: #ff87ab;
+  --subtext-color: #b0b8c2;
+
+  --tag-background: #ef447d1f;
+  --tag-color: #fca5b4;
+  --tag-border: #ef446f4d;
+
   --sotw-background: #220042;
 
   --picture-filter: invert(0.91) hue-rotate(180deg) contrast(1.05);
+
+  --media-fade-color: 25, 25, 25;
+  --media-fade-top: 0.85;
+  --media-fade-mid: 0.28;
+  --media-fade-bottom: 0.96;
+  --media-text-shadow: 0 2px 8px rgb(25, 25, 25, 0.85);
+
+  --bottleneck-border-color: #9b010ea6; 
+  --bottleneck-background-color: #9b010e46; 
 }
 
 [data-theme="light"] {
   --background: #dfe8eb;
   --container-background: #dfe8eb;
+  --container-border: 0.5px solid #a0b7c9;
+  --container-border-color: #a0b7c9; 
   --color: #000000;
-  --button-color: #a4031f;
+
+  --button-color: #e9556d;
   --link-color: #000000;
-  --link-color-hover: #6df7bd;
+  --link-color-hover: #246ddb;
+
   --header-background: #DAE0F2;
 
-  --tag-background: #6df7bd;
-  --tag-color: #190529;
+  --subtext-color: #51545e;
+
+  --tag-background: #6df7ec81;
+  --tag-color: #04053b;
+  --tag-border: #1643c08e;
+
   --sotw-background: #c9e7f1;
 
   --picture-filter: none;
+
+  --media-fade-color: 224, 232, 235;
+  --media-fade-top: 0.85;
+  --media-fade-mid: 0.25;
+  --media-fade-bottom: 0.96;
+  --media-text-shadow: 0 1px 6px rgba(224, 232, 235, 0.85);
+
+  --bottleneck-border-color: #ff5462b6; 
+  --bottleneck-background-color: #ff4c5b27; 
 }
 
 /* --- HEADER STYLES --- */
@@ -131,7 +167,7 @@ body {
   transition: 0.5s;
 }
 
-.item ul.dropdown > li {
+.item ul.dropdown>li {
   display: block;
 }
 
@@ -144,7 +180,7 @@ body {
   min-width: 160px;
   z-index: 3;
   border-radius: 5px;
-  border: var(--dark-container-border);
+  border: var(--container-border);
 }
 
 .link a:hover {
@@ -171,9 +207,12 @@ body {
 
 .toggle-switch {
   background-color: var(--background);
-  width: 50px; /* Ancho ajustado a 50px */
-  height: 25px; /* Alto ajustado a 25px */
-  border-radius: 12.5px; /* La mitad del alto para que sea ovalado */
+  width: 50px;
+  /* Ancho ajustado a 50px */
+  height: 25px;
+  /* Alto ajustado a 25px */
+  border-radius: 12.5px;
+  /* La mitad del alto para que sea ovalado */
   position: relative;
   transition: 0.3s;
   cursor: pointer;
@@ -196,11 +235,11 @@ body {
   transition: 0.3s;
 }
 
-.toggle-checkbox:checked + .toggle-switch {
+.toggle-checkbox:checked+.toggle-switch {
   background-color: #303030;
 }
 
-.toggle-checkbox:checked + .toggle-switch::before {
+.toggle-checkbox:checked+.toggle-switch::before {
   content: "";
   left: 28px;
   color: var(--background);
@@ -212,13 +251,47 @@ label {
 }
 
 button.button {
-  margin: 3px;
-  padding: 7px 20px;
+  margin: 2px;
+  padding: 6px 18px;
   cursor: pointer;
   border: 0.5px solid #464646;
   color: var(--color);
   background-color: transparent;
-  font-size: 14px;
+  font-size: 13px;
+}
+
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0;
+  gap: 10px;
+}
+
+
+.list li {
+  color: var(--subtext-color);
+  padding-left: 16px;
+  margin: 3px 0;
+  position: relative;
+  line-height: 1.5;
+}
+
+.list li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--escalia-logo);
+  font-weight: bold;
+}
+
+.list li strong {
+  color: var(--color);
+  font-weight: 500;
+}
+
+.subtext {
+  color: var(--subtext-color);
 }
 
 .button:hover {
@@ -227,15 +300,61 @@ button.button {
   transition: 0.4s;
 }
 
-.tag {
-  padding: 7px 14px;
+.btn-active {
+  margin: 2px;
+  padding: 6px 18px;
+  cursor: pointer;
+  border: 0.5px solid #464646;
+  color: var(--color);
+  background-color: transparent;
   font-size: 13px;
+  border: 0.5px solid var(--button-color);
+  background-color: var(--background);
+}
+
+.btn-active:hover {
+  border: 0.5px solid var(--button-color);
+  background-color: var(--button-color);
+  transition: 0.4s;
+}
+
+.tag {
+
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 30px;
+  letter-spacing: 0.3px;
+  transition: all 0.2s ease;
+
   background-color: var(--tag-background);
   /*background: linear-gradient(120deg, #3800667a, #3800667a);*/
-  background-size: 450px 100px;
   color: var(--tag-color);
-  border: 1px solid #ffffff25;
-  border-radius: 30px;
+  border: 1px solid var(--tag-border);
+}
+
+.st-green {
+  background-color: rgba(0, 255, 34, 0.205);
+  border: 1px solid #07fd3c91;
+  color: var(--color);
+}
+
+.st-yellow {
+  background-color: rgba(229, 255, 0, 0.205);
+  border: 1px solid #fded0791;
+  color: var(--color);
+}
+
+.st-red {
+  background-color: rgba(255, 0, 85, 0.205);
+  border: 1px solid #fd075191;
+  color: var(--color);
+}
+
+.tag:hover {
+  filter: brightness(1.15);
 }
 
 /* --- FOOTER ATRIBUTES --- */
@@ -266,7 +385,7 @@ footer .about-me {
   display: flex;
 }
 
-.social-logo > img {
+.social-logo>img {
   width: 30px;
   height: 30px;
 }
@@ -287,7 +406,7 @@ footer .about-me {
   width: 150px;
 }
 
-footer > .privacy-info {
+footer>.privacy-info {
   padding: 7px 0;
   display: flex;
   justify-content: space-between;
@@ -297,6 +416,12 @@ footer > .privacy-info {
 .rules ul {
   display: flex;
   gap: 8px;
+}
+
+.no-transition *,
+.no-transition *::before,
+.no-transition *::after {
+  transition: none !important;
 }
 
 @media screen and (max-width: 800px) {
@@ -342,7 +467,7 @@ footer > .privacy-info {
     color: var(--background);
   }
 
-  #menu:checked ~ .menu {
+  #menu:checked~.menu {
     display: inline;
   }
 

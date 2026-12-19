@@ -1,7 +1,6 @@
 :root {
   --hbc-container-backgorund: linear-gradient(110deg, #17505244 10%, #2f266142);
 
-  --dark-container-border: 0.5px solid #303030;
   --global-container-border: 5px;
 }
 
@@ -159,7 +158,7 @@ h4 {
   border-image-slice: 1;
   border-image-width: 4px;
   border-image-outset: 0;
-  animation: gradientBorder 17s linear infinite;
+  animation: gradientBorder 24s linear infinite;
 }
 
 @keyframes gradientBorder {

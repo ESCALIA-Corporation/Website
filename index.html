@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html data-theme="dark" lang="en">
+<html data-theme="light" lang="en">
 
 <head>
     <meta charset="UTF-8" />
+    <script src="scripts/theme.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="jxsNYaYexEYAO6rML_X25AjsVwrg04iAzk_HkpSbo0g" />
     <meta name="description"
@@ -43,10 +44,10 @@
                 <a class="link" href="projects.html">
                     <button class="header-link">Projects</button></a>
                 <ul class="dropdown">
+                    <li><a class="link" href="./etc/project-sections/code-projects/code-projects.html">
+                            <button class="header-link link-sub">Code Projects</button></a></li>
                     <li><a class="link" href="#">
-                            <button class="header-link link-sub">Python</button></a></li>
-                    <li><a class="link" href="#">
-                            <button class="header-link link-sub">Java</button></a></li>
+                            <button class="header-link link-sub">IoT Projects</button></a></li>
                     <li><a class="link" href="#">
                             <button class="header-link link-sub">Javascript</button></a></li>
                 </ul>
@@ -75,7 +76,7 @@
         <p>Welcome to my Project portfolio, everything here as well as the website was made by me, you can
             see the source code of this same</p>
         <div class="title-controls">
-            <a href="https://github.com/ESCALIA-Corporation/Website">
+            <a href="./projects.html">
                 <button class="button">Projects</button>
             </a>
             <a href="about.html">
@@ -122,41 +123,68 @@
 
         <section class="projects-cards-container container">
             <div class="project-card">
-                <figure><img src="" alt=""></figure>
-                <div>
-                    <div class="project-image">
+                <div class="project-header">
+                    <div class="project-media-stage">
+                        <div class="project-date">
+                            <p>December 2026 - 1.0 Stable</p>
+                        </div>
 
+                        <div class="project-image">
+                            <img src="./library/pictures/cat_cards.jpg" alt="Portability Automation">
+                        </div>
+
+                        <div class="tags-container">
+                            <button class="tag">Python</button>
+                            <button class="tag">SQL</button>
+                        </div>
                     </div>
-                    <div class="tags-container">
-                        <button class="tag">Python</button>
-                        <button class="tag">0.9 Beta</button>
+
+                    <div class="project-title">
+                        <h2>Portability Automation</h2>
+                        <p class="tag st-green">Finished</p>
                     </div>
-                    <h2>Portability Automation</h2>
-                    <br>
-                    <p>Currently I working in a automation that avoid repetitive tasks and reduce work times, using web
-                        technologies and Python to automate ambiguous tasks</p>
-                    <br>
-                    <div class="controls">
-                        <a href="./articles/article1/project_1.html">
+
+                    <div class="project-content">
+                        <p>Currently I working in a automation tool that avoid repetitive tasks and reduce work times,
+                            using web
+                            technologies and Python to automate ambiguous tasks</p>
+                    </div>
+
+                    <div class="controls project-controls">
+                        <a href="./etc/articles/article1/project_1.html">
                             <button class="button">View</button>
                         </a>
                     </div>
                 </div>
             </div>
-            <div class="project-card">
-                <figure><img src="" alt=""></figure>
-                <div>
-                    <div class="project-image">
 
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-media-stage">
+                        <div class="project-date">
+                            <p>January 2027 - 0.2 Beta</p>
+                        </div>
+
+                        <div class="project-image">
+                            <img src="./library/pictures/cat_cards.jpg" alt="Portability Automation">
+                        </div>
+
+                        <div class="tags-container">
+                            <button class="tag">HTML</button>
+                            <button class="tag">CSS</button>
+                        </div>
                     </div>
-                    <div class="tags-container">
-                        <button class="tag">WSL</button>
-                        <button class="tag">1.0</button>
+
+                    <div class="project-title">
+                        <h2>Cybersecurity Portfolio</h2>
+                        <p class="tag st-yellowz">On Progress</p>
                     </div>
-                    <h2>Cybersecurity Portfolio</h2>
-                    <p>My next cybersecurity portfolio possibly created in react hosted on github</p>
-                    <br>
-                    <div class="controls">
+
+                    <div class="project-content">
+                        <p>My next cybersecurity portfolio possibly created in react hosted on github</p>
+                    </div>
+
+                    <div class="controls project-controls">
                         <a href="https://escalia-corporation.github.io/Cybersecurity-website/">
                             <button class="button">View</button>
                         </a>
@@ -165,9 +193,37 @@
             </div>
         </section>
 
+        <section class="learning-section">
+            <div class="learning-title">
+                <h3>Learning</h3>
+            </div>
+            <div class="learning-cards">
+                <div class="learning-article">
+                    <div class="learning-header">
+                        <div class="article-title">
+                            <h2>Create a Repository on Github</h2>
+                            <div class="learning-tags">
+                                <button class="tag">Github</button>
+                                <button class="tag">Beginner</button>
+                                <button class="tag">Containers and Repositories</button>
+                            </div>
+                        </div>
+                        <div class="article-controls">
+                            <button class="button">View</button>
+                        </div>
+                    </div>
+                    <div class="learning-content">
+                        <p>Explanation step by step to how to create a repository on github with git console commands
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
         <div class="me-mesh-container">
             <div class="me-mesh-shape me-shape-purple"></div>
-            <div class="me-mesh-shape me-shape-yellow"></div>
+            <div class="me-mesh-shape me-shape-pink"></div>
 
             <section class="me">
                 <div class="me-picture">
@@ -182,8 +238,7 @@
                         <div class="me-text">
                             <p>Hi, I'm <b>Alejandro Barrientos </b></p>
                             <br>
-                            <p>
-                                I'm Fresh Graduate Technology Information Engineer with a strong interest in become a
+                            <p>I'm Fresh Graduate Technology Information Engineer with a strong interest in become a
                                 Cybersecurity Specialist, I have knowledge in web development, Essentials in Network
                                 Security, actually i'm keep developing important skills such as all related with the
                                 cloud computing and curiosity with the emergent technologies such Artificial
@@ -196,27 +251,9 @@
                 </div>
 
             </section>
+            <br><br><br>
         </div>
 
-        <section class="learning">
-            <h2>Tutorials - Learning for Everyone</h2>
-            <div class="article">
-                <div class="content-article">
-                    <button class="tag">Github</button>
-                    <button class="tag">Beginner</button>
-                    <button class="tag">Containers and Repositories</button>
-                    <h2>Create a Repository on Github</h2>
-                    <div class="article-body">
-                        <p>Explanation of how to create a repository on github with git console commands</p>
-                    </div>
-                </div>
-                <div class="controls">
-                    <a href="">
-                        <button class="button">View</button>
-                    </a>
-                </div>
-            </div>
-        </section>
 
         <section class="long-cards container">
             <div class="long-card">
@@ -303,7 +340,7 @@
                 </ul>
             </div>
             <div class="credits">
-                <p>&copy; ESCALIA 2024</p>
+                <p>&copy; ESCALIA 2026</p>
             </div>
         </div>
     </footer>

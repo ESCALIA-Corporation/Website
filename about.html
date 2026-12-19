@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html data-theme="dark" lang="en">
+<html data-theme="light" lang="en">
 
 <head>
     <meta charset="UTF-8" />
+    <script src="scripts/theme.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
         content="Conoce a Alejandro Barrinetos Escalante fundador de ESCALIA, estudiante entusiasta y apasionado por el aprendizaje y el desarrollo web">
@@ -17,7 +18,7 @@
     <link rel="Icon" href="library/logotype_resourses/ESCALIA/ESCALIALogoCA.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link
+    <link
         href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
@@ -45,99 +46,92 @@
                 </label>
             </li>
             <li class="item">
-                <a class="link" href="index.html">
+                <a class="link" href="./index.html">
                     <button class="header-link">Home</button></a>
             </li>
             <li class="item">
-                <a class="link" href="projects.html">
+                <a class="link" href="./projects.html">
                     <button class="header-link">Projects</button></a>
                 <ul class="dropdown">
+                    <li><a class="link" href="./etc/project-sections/code-projects/code-projects.html">
+                            <button class="header-link link-sub">Code Projects</button></a></li>
                     <li><a class="link" href="#">
-                            <button class="header-link link-sub">Python</button></a></li>
-                    <li><a class="link" href="#">
-                            <button class="header-link link-sub">Java</button></a></li>
+                            <button class="header-link link-sub">IoT Projects</button></a></li>
                     <li><a class="link" href="#">
                             <button class="header-link link-sub">Javascript</button></a></li>
                 </ul>
             </li>
             <li class="item">
-                <a class="link" href="news.html">
+                <a class="link" href="./news.html">
                     <button class="header-link">News</button></a>
             </li>
         </ul>
     </header>
 
     <main class="about-container">
-        <button class="tag">0.8.1 – Spring 2026 Collection</button>
+        <button class="tag">0.9 – 2026 Winter Collection</button>
         <br><br><br><br>
+        <div class="me-controls">
+            <button class="btn-career active">Web Development</button>
+            <button class="btn-career">Cybersecurity</button>
+        </div>
         <section class="about-me">
             <div class="me-header">
-                <div class="me-head-sidebar">
-                    <figure><img src="/library/pictures/cat_cards.jpg" alt="">
-                    </figure>
-                    <br>
-                    <h2>Alejandro Barrientos</h2>
-                    <br>
-                    <P>+52 7732005857</P>
-                    <p>alexalejandro4141@gmail.com</p>
-                    <p>Iztacalco, CDMX, Mexico</p>
+                <div class="me-picture">
+                    <img src="./library/pictures/cat_cards.jpg" alt="">
                 </div>
 
-                <div class="me-body">
-                    <div class="me-controls">
-                        <button class="carreer">Web Development</button>
-                        <button class="carreer">Cybersecurity</button>
-                    </div>
+                <div class="me-title">
+
+                    <h2>Alejandro Barrientos Escalante</h2>
+
                     <div class="me-social">
-                        <h3>Let's Conect</h3>
-                        <br>
+                        <div class="social-info">
+                            <p class="">Iztacalco, Mexico City, Mexico</p>
+                            <p class="">Alexalejandro4141@gmail.com</p>
+                        </div>
                         <div class="media-links">
                             <div class="social-link">
-                                <a href="https://www.facebook.com/beofalejandro">
-                                    <svg class="footer-logo" width="25px" height="30px" viewBox="0 0 20 15"
-                                        version="1.1" xmlns="http://www.w3.org/2000/svg">
+                                <a href="https://www.facebook.com/beofalejandro" target="_blank" aria-label="Facebook">
+                                    <svg class="footer-logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                         <path fill="currentColor"
                                             d="M12.821 19V10h2.732l0.447-4H12.82V4.052C12.82 3.022 12.848 2 14.287 2h1.458V-0.86C15.745-0.903 14.493-1 13.226-1c-2.646 0-4.302 1.657-4.302 4.7L8.923 6H6v4h2.923v9H12.821z">
                                         </path>
                                     </svg>
                                 </a>
                             </div>
+
                             <div class="social-link">
-                                <a href="https://www.instagram.com/beofalejandro/">
-                                    <svg class="footer-logo" width="28px" viewBox="-1 -1 24 24"
-                                        xmlns="http://www.w3.org/2000/svg">
+                                <a href="https://www.instagram.com/beofalejandro/" target="_blank"
+                                    aria-label="Instagram">
+                                    <svg class="footer-logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                         <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
                                             d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z" />
                                         <path
                                             d="M18 5C17.4477 5 17 5.44772 17 6C17 6.55228 17.4477 7 18 7C18.5523 7 19 6.55228 19 6C19 5.44772 18.5523 5 18 5Z"
-                                            fill="#FFFFFF" />
+                                            fill="currentColor" />
                                         <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
                                             d="M1.65396 4.27606C1 5.55953 1 7.23969 1 10.6V13.4C1 16.7603 1 18.4405 1.65396 19.7239C2.2292 20.8529 3.14708 21.7708 4.27606 22.346C5.55953 23 7.23969 23 10.6 23H13.4C16.7603 23 18.4405 23 19.7239 22.346C20.8529 21.7708 21.7708 20.8529 22.346 19.7239C23 18.4405 23 16.7603 23 13.4V10.6C23 7.23969 23 5.55953 22.346 4.27606C21.7708 3.14708 20.8529 2.2292 19.7239 1.65396C18.4405 1 16.7603 1 13.4 1H10.6C7.23969 1 5.55953 1 4.27606 1.65396C3.14708 2.2292 2.2292 3.14708 1.65396 4.27606ZM13.4 3H10.6C8.88684 3 7.72225 3.00156 6.82208 3.0751C5.94524 3.14674 5.49684 3.27659 5.18404 3.43597C4.43139 3.81947 3.81947 4.43139 3.43597 5.18404C3.27659 5.49684 3.14674 5.94524 3.0751 6.82208C3.00156 7.72225 3 8.88684 3 10.6V13.4C3 15.1132 3.00156 16.2777 3.0751 17.1779C3.14674 18.0548 3.27659 18.5032 3.43597 18.816C3.81947 19.5686 4.43139 20.1805 5.18404 20.564C5.49684 20.7234 5.94524 20.8533 6.82208 20.9249C7.72225 20.9984 8.88684 21 10.6 21H13.4C15.1132 21 16.2777 20.9984 17.1779 20.9249C18.0548 20.8533 18.5032 20.7234 18.816 20.564C19.5686 20.1805 20.1805 19.5686 20.564 18.816C20.7234 18.5032 20.8533 18.0548 20.9249 17.1779C20.9984 16.2777 21 15.1132 21 13.4V10.6C21 8.88684 20.9984 7.72225 20.9249 6.82208C20.8533 5.94524 20.7234 5.49684 20.564 5.18404C20.1805 4.43139 19.5686 3.81947 18.816 3.43597C18.5032 3.27659 18.0548 3.14674 17.1779 3.0751C16.2777 3.00156 15.1132 3 13.4 3Z" />
                                     </svg>
                                 </a>
                             </div>
+
                             <div class="social-link">
-                                <a href="https://github.com/ESCALIA-Corporation/Website">
-                                    <svg class="footer-logo" width="28px" viewBox="-3 -2 25 25"
-                                        xmlns="http://www.w3.org/2000/svg">
+                                <a href="https://github.com/ESCALIA-Corporation/Website" target="_blank"
+                                    aria-label="GitHub">
+                                    <svg class="footer-logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                         <path fill="currentColor"
-                                            d="M4.0744 2.9938C4.13263 1.96371 4.37869 1.51577 5.08432 1.15606C5.84357 0.768899 7.04106 0.949072 8.45014 1.66261C9.05706 1.97009 9.11886 1.97635 10.1825 1.83998C11.5963 1.65865 13.4164 1.65929 14.7213 1.84164C15.7081 1.97954 15.7729 1.97265 16.3813 1.66453C18.3814 0.651679 19.9605 0.71795 20.5323 1.8387C20.8177 2.39812 20.8707 3.84971 20.6494 5.04695C20.5267 5.71069 20.5397 5.79356 20.8353 6.22912C22.915 9.29385 21.4165 14.2616 17.8528 16.1155C17.5801 16.2574 17.3503 16.3452 17.163 16.4167C16.5879 16.6363 16.4133 16.703 16.6247 17.7138C16.7265 18.2 16.8491 19.4088 16.8973 20.4002C16.9844 22.1922 16.9831 22.2047 16.6688 22.5703C16.241 23.0676 15.6244 23.076 15.2066 22.5902C14.9341 22.2734 14.9075 22.1238 14.9075 20.9015C14.9075 19.0952 14.7095 17.8946 14.2417 16.8658C13.6854 15.6415 14.0978 15.185 15.37 14.9114C17.1383 14.531 18.5194 13.4397 19.2892 11.8146C20.0211 10.2698 20.1314 8.13501 18.8082 6.83668C18.4319 6.3895 18.4057 5.98446 18.6744 4.76309C18.7748 4.3066 18.859 3.71768 18.8615 3.45425C18.8653 3.03823 18.8274 2.97541 18.5719 2.97541C18.4102 2.97541 17.7924 3.21062 17.1992 3.49805L16.2524 3.95695C16.1663 3.99866 16.07 4.0147 15.975 4.0038C13.5675 3.72746 11.2799 3.72319 8.86062 4.00488C8.76526 4.01598 8.66853 3.99994 8.58215 3.95802L7.63585 3.49882C7.04259 3.21087 6.42482 2.97541 6.26317 2.97541C5.88941 2.97541 5.88379 3.25135 6.22447 4.89078C6.43258 5.89203 6.57262 6.11513 5.97101 6.91572C5.06925 8.11576 4.844 9.60592 5.32757 11.1716C5.93704 13.1446 7.4295 14.4775 9.52773 14.9222C10.7926 15.1903 11.1232 15.5401 10.6402 16.9905C10.26 18.1319 10.0196 18.4261 9.46707 18.4261C8.72365 18.4261 8.25796 17.7821 8.51424 17.1082C8.62712 16.8112 8.59354 16.7795 7.89711 16.5255C5.77117 15.7504 4.14514 14.0131 3.40172 11.7223C2.82711 9.95184 3.07994 7.64739 4.00175 6.25453C4.31561 5.78028 4.32047 5.74006 4.174 4.83217C4.09113 4.31822 4.04631 3.49103 4.0744 2.9938Z" />
-                                        <path fill="currentColor"
-                                            d="M3.33203 15.9454C3.02568 15.4859 2.40481 15.3617 1.94528 15.6681C1.48576 15.9744 1.36158 16.5953 1.66793 17.0548C1.8941 17.3941 2.16467 17.6728 2.39444 17.9025C2.4368 17.9449 2.47796 17.9858 2.51815 18.0257C2.71062 18.2169 2.88056 18.3857 3.05124 18.5861C3.42875 19.0292 3.80536 19.626 4.0194 20.6962C4.11474 21.1729 4.45739 21.4297 4.64725 21.5419C4.85315 21.6635 5.07812 21.7352 5.26325 21.7819C5.64196 21.8774 6.10169 21.927 6.53799 21.9559C7.01695 21.9877 7.53592 21.998 7.99999 22.0008C8.00033 22.5527 8.44791 23.0001 8.99998 23.0001C9.55227 23.0001 9.99998 22.5524 9.99998 22.0001V21.0001C9.99998 20.4478 9.55227 20.0001 8.99998 20.0001C8.90571 20.0001 8.80372 20.0004 8.69569 20.0008C8.10883 20.0026 7.34388 20.0049 6.67018 19.9603C6.34531 19.9388 6.07825 19.9083 5.88241 19.871C5.58083 18.6871 5.09362 17.8994 4.57373 17.2891C4.34391 17.0194 4.10593 16.7834 3.91236 16.5914C3.87612 16.5555 3.84144 16.5211 3.80865 16.4883C3.5853 16.265 3.4392 16.1062 3.33203 15.9454Z" />
+                                            d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
                                     </svg>
                                 </a>
                             </div>
+
                             <div class="social-link">
-                                <a href="https://www.linkedin.com/in/beofalejandro/">
-                                    <svg class="footer-logo" width="28px" viewBox="-2 -3 25 25" version="1.1"
-                                        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                                        <g transform="translate(-180.000000, -7479.000000)">
-                                            <g transform="translate(56.000000, 160.000000)">
-                                                <path fill="currentColor"
-                                                    d="M144,7339 L140,7339 L140,7332.001 C140,7330.081 139.153,7329.01 137.634,7329.01 C135.981,7329.01 135,7330.126 135,7332.001 L135,7339 L131,7339 L131,7326 L135,7326 L135,7327.462 C135,7327.462 136.255,7325.26 139.083,7325.26 C141.912,7325.26 144,7326.986 144,7330.558 L144,7339 L144,7339 Z M126.442,7323.921 C125.093,7323.921 124,7322.819 124,7321.46 C124,7320.102 125.093,7319 126.442,7319 C127.79,7319 128.883,7320.102 128.883,7321.46 C128.884,7322.819 127.79,7323.921 126.442,7323.921 L126.442,7323.921 Z M124,7339 L129,7339 L129,7326 L124,7326 L124,7339 Z">
-                                                </path>
-                                            </g>
-                                        </g>
+                                <a href="https://www.linkedin.com/in/beofalejandro/" target="_blank"
+                                    aria-label="LinkedIn">
+                                    <svg class="footer-logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill="currentColor"
+                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                                     </svg>
                                 </a>
                             </div>
@@ -145,311 +139,466 @@
                     </div>
                 </div>
             </div>
-
-            <div class="web-dev">
-                <div class="me-header">
-                    <div class="me-head-sidebar">
-                        <h2>About Me</h2>
-                        <br>
-                        <p>TICs Engineer specialized in Cybersecurity and Network Operations (NOC). Proven experience in
-                            monitoring critical mobile network infrastructure (HSS, SPGW, SBC) for tier-1
-                            telecommunications providers. Expert in managing secure access via Cyberark and automating
-                            monitoring tasks using Python and Linux. Certified in CCNA and Google Cybersecurity, with a
-                            track record of developing award-winning IoT and data-driven security solutions . Committed
-                            to protecting organizational integrity through proactive threat analysis and incident
-                            response.</p>
-                        <br>
-                        <h2>Skills</h2>
-                        <br>
-                        <div class="skill-section">
-                            <div class="skill-cell">
+            <div class="introduction">
+                <h2>About Me</h2>
+                <br>
+                <p>ICT Engineer focused on Networking. Solid experience in monitoring critical mobile network
+                    infrastructure, utilizing tools like CyberArk for access management and Nagios to ensure service
+                    continuity. Specialist in developing technical solutions using Python and IoT, experienced in NOC
+                    operations, critical network element monitoring (HSS, SBC, SPGW, DRA) using Nagios, Zabbix, and
+                    VIAVI, and network troubleshooting across Routing, Switching, VLANs, and OSPF, GitHub certified,
+                    with capabilities in incident management, automation ambiguous processes, KPI analysis for critical
+                    devices</p>
+                <br>
+            </div>
+            <div class="summary webdev">
+                <div class="sidebar">
+                    <div class="technical-skills">
+                        <h2>Technical Skills</h2>
+                        <br><br>
+                        <div class="skill-container">
+                            <div class="skill-value">
                                 <div class="skill-name">
-                                    <p>Git</p>
+                                    <p class="tag">SQL</p>
                                 </div>
-                                <div class="skill-value">
+                                <div class="skill-indicator">
                                     <div class="value-container">
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value "></button>
-                                        <button class="value "></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
                                     </div>
                                 </div>
                             </div>
-                            <div class="skill-cell">
+                            <div class="skill-value">
                                 <div class="skill-name">
-                                    Google Cloud
+                                    <p class="tag">Linux</p>
                                 </div>
-                                <div class="skill-value">
+                                <div class="skill-indicator">
                                     <div class="value-container">
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value "></button>
-                                        <button class="value "></button>
-                                        <button class="value "></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="skill-value">
+                            <div class="skill-value">
+                                <div class="skill-name">
+                                    <p class="tag">Git / GitHub</p>
+                                </div>
+                                <div class="skill-indicator">
+                                    <div class="value-container">
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-value">
+                                <div class="skill-name">
+                                    <p class="tag">Java</p>
+                                </div>
+                                <div class="skill-indicator">
+                                    <div class="value-container">
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-value">
+                                <div class="skill-name">
+                                    <p class="tag">Python</p>
+                                </div>
+                                <div class="skill-indicator">
+                                    <div class="value-container">
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skill-value">
+                                <div class="skill-name">
+                                    <p class="tag">Cloud Computing</p>
+                                </div>
+                                <div class="skill-indicator">
+                                    <div class="value-container">
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                    </div>
+                                </div>
+                            </div>
 
                         </div>
+                    </div>
 
+
+
+
+                    <div class="soft-skills">
+                        <br><br>
+                        <h2>Soft Skills</h2>
                         <br>
+                        <div class="skill-container">
+
+
+                            <div class="skill-name">
+                                <p class="tag">Problem Solving</p>
+                                <p class="tag">Communication</p>
+                                <p class="tag">Critical Thinking</p>
+                                <p class="tag">Proactive</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="languages">
+                        <br><br>
                         <h2>Languages</h2>
-                        <div class="skill-section">
-                            <div class="skill-cell">
+                        <br><br>
+                        <div class="skill-container">
+                            <div class="skill-value">
                                 <div class="skill-name">
-                                    <p>Spanish - Native</p>
+                                    <p class="tag">Spanish</p>
                                 </div>
-                                <div class="skill-value">
+                                <div class="skill-indicator">
                                     <div class="value-container">
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
                                     </div>
                                 </div>
                             </div>
-                            <div class="skill-cell">
+                            <div class="skill-value">
                                 <div class="skill-name">
-                                    <p>English - A2</p>
+                                    <p class="tag">English</p>
                                 </div>
-                                <div class="skill-value">
+                                <div class="skill-indicator">
                                     <div class="value-container">
-                                        <button class="value active-value"></button>
-                                        <button class="value active-value"></button>
-                                        <button class="value "></button>
-                                        <button class="value "></button>
-                                        <button class="value "></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value btn-value-active"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
+                                        <button class="btn-value"></button>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="me-body">
-                        <h2>Professional Experience</h2>
-                        <br>
+                </div>
+                <div class="content-body">
+                    <h2>Professional Experience</h2>
+                    <br>
 
-                        <div class="cv-profesional-experience">
-                            <div class="work">
-                                <div class="enterprise-name">
-                                    <p>AT&T</p>
-                                </div>
-                                <div class="role-title">
-                                    <b>NOC CORE CS&PS Intern</b>
-                                    <p>September 2025 - December 2025</p>
-                                </div>
-
-                                <div class="role-description">
-                                    <p>I serve as a Mobile Network Monitoring Analyst, leveraging
-                                        tools such as CyberArk and Remote Desktop to monitor KPIs for critical
-                                        infrastructure,
-                                        including HSS, SPGW, SBC, DRA, and STP. I utilize monitoring platforms like
-                                        Nagios,
-                                        Paessler, Nokia, and Ericsson to detect network faults and generate technical
-                                        incidents
-                                        to ensure rapid resolution and network stability.</p>
-                                    <br>
-                                    <b>• Skills: Python, C#, HTML, CSS, JavaScript, SQL, NoSQL, Linux, Windows,
-                                        Networking, Cybersecurity</b>
-                                </div>
+                    <div class="cv-profesional-experience">
+                        <div class="position">
+                            <div class="enterprise-name">
+                                <h4>HITSS Mexico</h4>
                             </div>
-                            <br>
-                            <div class="work">
-                                <div class="enterprise-name">
-                                    <p>ITSOEH</p>
-                                </div>
-                                <div class="role-title">
-                                    <b>Front-end & Back-end Developer</b>
-                                    <p>January 2025 - July 2025</p>
-                                </div>
-
-                                <div class="role-description">Developed a desktop application using windows forms and
-                                    C# to improve a solution for enterprises looking to optimize tools and machinery
-                                    administration to ensure the company could quickly access data about its equipment
-                                </div>
+                            <div class="role-title">
+                                <b>Mobile Network Engineer Consultant</b>
+                                <p>February 2026 - Present</p>
                             </div>
-                            <br>
-                            <div class="work">
-                                <div class="enterprise-name">
-                                    <p>ITSOEH</p>
-                                </div>
-                                <div class="role-title">
-                                    <b>Front-end & Back-end Developer</b>
-                                    <p>July 2024 - January 2025</p>
-                                </div>
 
-                                <div class="role-description">Designed and developed user interfaces using HTML/CSS,
-                                    JavaScript, and integrated them with SQL Server. We developed a web-based
-                                    administrative tool using PHP to streamline database management for staff, improving
-                                    operational efficiency and accessibility
-                                </div>
-                            </div>
-                            <br>
-                            <div class="work">
-                                <div class="enterprise-name">
-                                    <p>ITSOEH</p>
-                                </div>
-                                <div class="role-title">
-                                    <b>Team Leader & Back-end Developer</b>
-                                    <p>May 2024 - December 2024</p>
-                                </div>
-
-                                <div class="role-description">Led a team of developers in creating a web application
-                                    to transition local businesses into eCommerce, Managed project tasks, assigned
-                                    responsibilities, and contributed to both front-end HTML/CSS and back-end JavaScript
-                                    development. Implemented version control and collaboration using GitHub</div>
-                            </div>
-                        </div>
-                        <br>
-                        <br>
-                        <h2>Education</h2>
-                        <br>
-                        <div class="cv-profesional-education">
-                            <div class="education">
-                                <div class="enterprise-name">
-                                    <p>Higher Technological Institute of the West of the State of Hidalgo</p>
-                                </div>
-                                <div class="role-title">
-                                    <b>Bachelor’s degree in information and communication technologies</b>
-                                    <p>2021 - 2025</p>
-                                </div>
-                                <div class="role-description">
-                                    <p>I studied computer science at the ITSOEH, a private university in Hidalgo,
-                                        Mexico.
-                                        I was able to obtain a Bachelor of Science in Computer Science degree with a
-                                        specialization in Cybersecurity and Network Operations (NOC). I also obtained a
-                                        Certificate in Cybersecurity and Network Operations (NOC) from the same
-                                        institution.
-                                    </p>
+                            <div class="role-description">
+                                <ul class="list">
+                                    <li>Provided technical support for the mobile network utilizing Telcel BES, Huawei
+                                        Provisioning, and SQL.</li>
+                                    <li>Managed incident tickets related to order provisioning, troubleshooting service
+                                        failures and Provisioning</li>
+                                    <li>Developed automation tool using Python for the daily phones number porting,
+                                        eliminating a repetitive task and
+                                        reducing response time, later improving it in a web application.</li>
+                                </ul>
+                                <div class="tag-container">
+                                    <p class="tag">Git</p>
+                                    <p class="tag">SQL</p>
+                                    <p class="tag">Linux</p>
+                                    <p class="tag">Windows</p>
+                                    <p class="tag">Python</p>
                                 </div>
                             </div>
                         </div>
-                        <br>
-                        <br>
-                        <h2>Certifications</h2>
-                        <br>
-                        <div class="cv-profesional-certifications">
-                            <div class="credential">
-                                <div class="creds-title">
-                                    <p>Linux Shell</p>
-                                    <a href="">
-                                        <button class="cred-link"><b>Verify credential</b></button>
-                                    </a>
+                        <div class="position">
+                            <div class="enterprise-name">
+                                <h4>AT&T</h4>
+                            </div>
+                            <div class="role-title">
+                                <b>NOC Mobile Network Monitoring Intern</b>
+                                <p>September 2025 – December 2025</p>
+                            </div>
 
-                                </div>
-                                <div class="creds-emisor">
-                                    <p>AT&T</p>
-                                </div>
-                                <div class="creds-skils">
-                                    <b>Skills: Linux, Shell, Automation</b>
+                            <div class="role-description">
+                                <ul class="list">
+                                    <li>Served as a mobile network monitoring analyst utilizing CyberArk and Remote
+                                        Desktop for secure access.</li>
+                                    <li>Monitored and reviewed KPIs for critical devices (HSS, SPGW, SBC, DRA, STP)
+                                        using technologies such as Nagios,
+                                        Paessler, Nokia, and Ericsson to identify network faults.</li>
+                                    <li>Managed incident creation and ticketing to ensure prompt resolution and prevent
+                                        severe service loss.</li>
+                                </ul>
+                                <div class="tag-container">
+                                    <p class="tag">Git</p>
+                                    <p class="tag">SQL</p>
+                                    <p class="tag">Linux</p>
+                                    <p class="tag">Windows</p>
+                                    <p class="tag">Python</p>
                                 </div>
                             </div>
-                            <br>
-                            <div class="credential">
-                                <div class="creds-title">
-                                    <p>Linux Shell</p>
-                                    <a href="">
-                                        <button class="cred-link"><b>Verify credential</b></button>
-                                    </a>
-
-                                </div>
-                                <div class="creds-emisor">
-                                    <p>AT&T</p>
-                                </div>
-                                <div class="creds-skils">
-                                    <b>Skills: Linux, Shell, Automation</b>
-                                </div>
+                        </div>
+                        <div class="position">
+                            <div class="enterprise-name">
+                                <h4>ITSOEH</h4>
                             </div>
-                            <br>
-                            <div class="credential">
-                                <div class="creds-title">
-                                    <p>Linux Shell</p>
-                                    <a href="">
-                                        <button class="cred-link"><b>Verify credential</b></button>
-                                    </a>
-
-                                </div>
-                                <div class="creds-emisor">
-                                    <p>AT&T</p>
-                                </div>
-                                <div class="creds-skils">
-                                    <b>Skills: Linux, Shell, Automation</b>
-                                </div>
+                            <div class="role-title">
+                                <b>Front & Backend Developer</b>
+                                <p>June 2024 – January 2025</p>
                             </div>
-                            <br>
-                            <div class="credential">
-                                <div class="creds-title">
-                                    <p>Linux Shell</p>
-                                    <a href="">
-                                        <button class="cred-link"><b>Verify credential</b></button>
-                                    </a>
 
-                                </div>
-                                <div class="creds-emisor">
-                                    <p>AT&T</p>
-                                </div>
-                                <div class="creds-skils">
-                                    <b>Skills: Linux, Shell, Automation</b>
+                            <div class="role-description">
+                                <ul class="list">
+                                    <li>Designed and developed interactive interfaces and administrative tools utilizing
+                                        a Full-stack approach with
+                                        HTML, CSS, and JavaScript for the front-end, and PHP for server-side logic and
+                                        SQL Server database
+                                        integration.</li>
+                                    <li>Managed the software development lifecycle (SDLC) using Git and GitHub,
+                                        implementing version control best
+                                        practices for change tracking, collaboration, and source code backup.</li>
+                                    <li>Optimized operational efficiency and system accessibility, significantly
+                                        reducing response times for database
+                                        queries and record management.</li>
+                                </ul>
+                                <div class="tag-container">
+                                    <p class="tag">Git</p>
+                                    <p class="tag">SQL</p>
+                                    <p class="tag">Linux</p>
+                                    <p class="tag">Windows</p>
+                                    <p class="tag">Python</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+            </div>
+            <div class="projects">
+                <h2>Projects</h2>
+                <br><br>
 
-                <div class="cybersecurity">
-                    <div></div>
-                    <div></div>
+
+                <div class="project-container">
+                    <div class="project-header">
+                        <div class="project-title">
+                            <p class="tag">December 2026</p>
+                            <h4>| Streamlit Portability Automation</h4>
+                        </div>
+
+                        <button class="button">Visit Article</button>
+                    </div>
+                    <div class="project-body">
+                        <ul class="list">
+                            <li class="">Developed an Interactive Python application utilizing streamlit to automate the telecom
+                                portability process, reducing manual processing time by 2 hours and eliminating data
+                                entry bottlenecks
+                            </li>
+                        </ul>
+                    </div>
                 </div>
+                <br>
+            </div>
+
+            <div class="formation">
+                <h2>Courses and Certifications</h2>
+                <div>
+                    <div class="courses">
+                        <p>Click on any course to see their certficate of completion</p>
+                        <br>
+
+                        <ul class="list">
+                            <a href="https://www.credly.com/badges/3ac8d31b-ce00-47bc-9216-61dbd767b87d/public_url">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>CISCO | </strong>CCNAv7: Introduction to Networks.</h5>
+                                            <p class="tag">2023</p>
+                                        </div>
+
+                                        <p class="tag st-yellow">
+                                            Course</p>
+                                    </div>
+                                </li>
+                            </a>
+                            <a href="https://www.credly.com/badges/3bd98450-b36f-4dac-8c57-96a31a34c5ff/public_url">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>CISCO | </strong>CCNAv7: Switching, Routing, and Wireless
+                                                Essentials.</h5>
+                                            <p class="tag">2023</p>
+                                        </div>
+
+                                        <p class="tag st-yellow">
+                                            Course</p>
+                                    </div>
+                                </li>
+                            </a>
+                            <a href="https://www.credly.com/badges/cf159e24-9b32-477d-a8e2-0f2e58c99345/public_url">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>CISCO | </strong>Network Security.</h5>
+                                            <p class="tag">2023</p>
+                                        </div>
+
+                                        <p class="tag st-yellow">
+                                            Course</p>
+                                    </div>
+                                </li>
+                            </a>
+                            <a href="https://www.credly.com/badges/72235c83-ddff-45c5-bc45-3994d2990093/public_url">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>Google | </strong>Google Cloud Computing Foundations.</h5>
+                                            <p class="tag">2024</p>
+                                        </div>
+
+                                        <p class="tag st-yellow">
+                                            Course</p>
+                                    </div>
+                                </li>
+                            </a>
+                            <a href="https://www.credly.com/badges/bab156e7-6a7f-450a-a2d4-51b9b927c3ba/public_url">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>GitHub | </strong>
+                                                Foundations Certification.</h5>
+                                            <p class="tag">2025 - 2028</p>
+                                        </div>
+
+                                        <p class="tag st-green">
+                                            Certification</p>
+                                    </div>
+                                </li>
+                            </a>
+                            <a href="">
+                                <li class="courses-container">
+                                    <div class="course-header">
+                                        <div class="course-title">
+                                            <h5><strong>AT&T | </strong>Linux Shell.</h5>
+                                            <p class="tag">2025</p>
+                                        </div>
+
+                                        <p class="tag st-yellow">
+                                            Course</p>
+                                    </div>
+                                </li>
+                            </a>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <div class="ver-info-container">
-            <div>
-                <h2>0.8.1 STABLE - SPRING COLLECTION</h2>
-            </div>
-            <div class="ver-inf-commit-container">
-                <div class="ver-inf-commit-description">
-                    <p>You welcome to my portfolio, made only HTML, CSS and JavaScript, and I hope you enjoy it, and i
-                        recomend you visit my other websites focused in diferents topics, you can fin in the projects
-                        page or in the home page...</p>
-                    <br>
-                    <h3>New Design Styles</h3>
-                    <br>
-                    <p>In this version, i thougn in the improve new design styles, update some projects and add new
-                        content, so i this spring will be added new content focused in the thinks i done in the last
-                        year, i hope add the most important and add real pictures, also we will implement the
-                        inteconections between the others pages to make an ecosystem divided in diferents sections, web
-                        developement, maybe IoT and cybersecurity field, and i hope you enjoy it, if you have any
-                        suggestion or idea to improve the site, create a new issue or create a discussion in this
-                        repository, thanks for whatch</p>
-                    <br>
-                    <h3>New Features in this version:</h3>
-                    <br>
+
+        <div class="version-card-wrapper">
+            <div class="ver-info-container">
+                <div class="ver-header">
+                    <span class="version-badge">RELEASE NOTES</span>
+                    <h2>0.9.1 Stable - Winter Collection</h2>
                 </div>
-                <ul>
-                    <li>
-                        <p>• New Projects and fixed useless links</p>
-                    </li>
-                    <li>
-                        <p>• More UX/UI improvements to enhance the user experience</p>
-                    </li>
-                    <li>
-                        <p>• New fresh ideas to improve the site</p>
-                    </li>
-                    <li>
-                        <p>• We completed the cv resume, so you can see it in the about page</p>
-                    </li>
-                </ul>
+
+                <div class="ver-inf-commit-container">
+                    <div class="ver-inf-commit-description">
+                        <p>Welcome to my portfolio, made only with HTML, CSS and JavaScript. I hope you enjoy it, and I
+                            recommend you visit my other websites focused on different topics, which you can find on the
+                            projects page or on the home page...</p>
+
+                        <h3>New Design Styles</h3>
+                        <p>In this version, I focused on improving design styles, updating some projects, and adding new
+                            content. This spring, new content will be added focused on the work I've done over the last
+                            year, including real pictures. We will also implement interconnections between the other
+                            pages to create an ecosystem divided into different sections: web development, IoT, and
+                            cybersecurity. If you have any suggestions or ideas to improve the site, please create a new
+                            issue or start a discussion in this repository. Thanks for watching!</p>
+
+                        <h3>New Features in this version:</h3>
+                    </div>
+
+                    <ul class="list">
+                        <li>New Projects and fixed useless links</li>
+                        <li>UX/UI improvements to enhance the user experience</li>
+                        <li>New fresh ideas to improve the site</li>
+                        <li>Completed the CV resume, now available on the about page</li>
+                    </ul>
+                </div>
+
+                <div class="version-info-picture">
+                    <figure>
+                        <img src="" alt="Version Preview">
+                        <figcaption>Keep in touch</figcaption>
+                    </figure>
+                </div>
+
+                <div class="notes-footer">
+                    <a href="" class="notes-link">
+                        <div class="notes-container">
+                            <span class="esc-border-elegant">SEE MORE</span>
+                        </div>
+                    </a>
+                </div>
             </div>
-            <div class="version-info-picture">
-                <figure>
-                    <img src="" width="550px" style="border-radius: 10px; width: 100%;" alt="">
-                    <P>Keep in touch</P>
-                </figure>
-            </div>
+
+            <aside class="version-right-ribbon" aria-hidden="true">
+                <div class="ribbon-rotator">
+                    <div class="marquee-track">
+                        <div class="marquee-group">
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                        </div>
+                        <div class="marquee-group">
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                            <span>ESCALIA</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
         </div>
+
     </main>
 
 
@@ -477,7 +626,7 @@
                     </ul>
                 </div>
                 <div class="credits">
-                    <p>&copy; ESCALIA 2024</p>
+                    <p>&copy; ESCALIA 2026</p>
                 </div>
             </div>
         </footer>
